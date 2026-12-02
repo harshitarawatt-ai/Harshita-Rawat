@@ -1,11 +1,19 @@
-#include <stdio.h>
+
+#include <iostream>
+using namespace std;
 
 int main() {
-    for(int i=4;i>=1;i--) {
-        for(int j=1;j<=i;j++) {
-            printf("*");
-        }
-        printf("\n");
-    }
-    return 0;
-}
+    int a, b;
+
+    cout << "Enter first number: ";
+    cin >> a;
+
+    cout << "Enter second number: ";
+    cin >> b;
+
+    cout << "\nAddition = " << a + b;
+    cout << "\nSubtraction = " << a - b;
+    cout << "\nMultiplication = " << a * b;
+    cout << "\nDivision = " << (double)a / b;
+
+    return 0;}
